@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.session
+*.session-journal
+*.log
+logs/
+lu_list.txt
+availability.txt
